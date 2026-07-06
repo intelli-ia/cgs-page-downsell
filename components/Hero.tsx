@@ -12,30 +12,29 @@ export default function Hero() {
       />
 
       <div className="flex flex-col items-start text-left gap-5 max-w-xl px-6 py-16 w-full lg:items-start lg:gap-6 lg:px-8 lg:py-24 lg:ml-[6%] lg:max-w-2xl relative z-10">
-        <h1 className="font-serif font-bold text-accent text-[1.9rem] leading-[1.15] tracking-tight lg:text-[3rem]">
-          <span className="text-secondary">Espera!</span> Sua formação ainda não está completa.
+        <h1 className="font-serif font-bold text-accent text-[1.75rem] leading-[1.15] tracking-tight lg:text-[2.7rem]">
+          <span className="text-secondary">Calma!</span> Eu não quero que você fique de fora do{" "}
+          <span className="text-secondary">CORC</span> por causa de tempo ou investimento.
         </h1>
 
         <p className="font-serif font-light text-secondary/90 text-base leading-relaxed lg:text-xl">
-          Você acaba de garantir o CGS. Agora, eu vou te dar{" "}
-          <strong className="font-bold text-accent">150% de Cashback</strong>{" "}
-          para você destravar o <strong className="font-bold text-secondary">CORC completo</strong>{" "}
-          e nunca mais ter dúvidas na beira do leito.
+          Eu acredito tanto que o <strong className="font-bold text-secondary">CORC</strong> é o
+          que vai elevar o seu nível que decidi abrir uma{" "}
+          <strong className="font-bold text-accent">exceção que não existe em nenhum outro lugar</strong>.
         </p>
 
         <div className="flex flex-col gap-4 font-serif font-light text-secondary/75 text-sm leading-relaxed lg:text-base">
           <p>
-            Parabéns pela sua decisão. O Grandes Síndromes vai te dar as gavetas que você
-            precisa. Mas, deixa eu te fazer uma pergunta sincera:
+            Talvez um ano de compromisso agora pareça um passo muito grande, ou talvez o
+            investimento de <strong className="font-bold text-secondary">R$500</strong> não caiba
+            no seu orçamento hoje.
           </p>
 
           <p>
-            O que você vai fazer quando o paciente sair da &ldquo;Grande Síndrome&rdquo; e o
-            caso começar a exigir um raciocínio clínico profundo, passo a passo, em tempo real?
-          </p>
-
-          <p>
-            Eis aí o <strong className="font-bold text-secondary">Curso Online de Raciocínio Clínico, o CORC.</strong>
+            Mas eu não gostaria que você saia daqui apenas com o{" "}
+            <strong className="font-bold text-secondary">CGS</strong>, sem ter a experiência
+            completa de como nós pensamos a medicina na prática, caso a caso, no{" "}
+            <strong className="font-bold text-secondary">CORC</strong>.
           </p>
         </div>
 

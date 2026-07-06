@@ -5,7 +5,7 @@ import { BorderRotate } from "@/components/ui/animated-gradient-border";
 export default function Summary() {
   return (
     <section id="preco" className="section-dark py-14 lg:py-24 px-6">
-      <div className="max-w-2xl mx-auto">
+      <div className="max-w-3xl mx-auto">
         <p className="font-serif font-light text-accent text-xs sm:text-sm tracking-[0.25em] uppercase text-center mb-6">
           Oferta exclusiva de aluno CGS
         </p>
@@ -18,33 +18,38 @@ export default function Summary() {
           animationSpeed={6}
         >
           <div className="p-8 sm:p-12 lg:p-16 text-center">
-            <p className="font-serif font-light text-secondary/70 text-base lg:text-lg leading-relaxed max-w-lg mx-auto">
-              O CORC custa hoje <strong className="font-bold text-secondary">R$ 800,00</strong>.
-              Mas, como você já é aluno do CGS, eu decidi fazer algo inédito
-              para acelerar sua formação.
+            <p className="font-serif font-light text-secondary/70 text-base lg:text-lg leading-relaxed max-w-2xl mx-auto">
+              Por isso, eu &ldquo;quebrei as regras&rdquo; e criei uma condição única para você:
             </p>
 
-            <p className="font-serif font-bold text-secondary text-lg lg:text-xl leading-relaxed max-w-lg mx-auto mt-6">
-              Vou te dar{" "}
-              <span className="text-accent">150% de Cashback</span> sobre o
-              valor
-              <br />
-              que você acabou de investir.
+            <p className="font-serif font-bold text-secondary text-lg lg:text-xl leading-relaxed max-w-2xl mx-auto mt-6">
+              O <span className="text-accent">Acesso Semestral</span> ao CORC.
+            </p>
+
+            <p className="font-serif font-light text-secondary/70 text-base lg:text-lg leading-relaxed max-w-2xl mx-auto mt-6">
+              Você terá 6 meses de acesso completo a tudo o que o CORC oferece: as discussões
+              de casos reais, a comunidade e a base do raciocínio clínico. Tempo suficiente
+              para você sentir a transformação na sua prática e nunca mais olhar para um
+              paciente da mesma forma.
             </p>
 
             <Separator />
 
             <p className="font-serif font-light text-secondary/50 text-sm tracking-[0.15em] uppercase mb-2">
-              Formação completa por apenas
+              E o investimento?
+            </p>
+
+            <p className="font-serif font-light text-secondary/70 text-sm lg:text-base leading-relaxed max-w-2xl mx-auto mb-6">
+              Em vez dos R$ 500 do plano anual, você vai garantir seus 6 meses por apenas:
             </p>
 
             <div className="flex items-baseline justify-center gap-2 mb-1">
               <span className="line-through text-secondary/30 font-serif font-light text-lg mr-2">
-                R$ 800
+                R$ 500
               </span>
               <span className="font-serif font-bold text-secondary text-2xl">R$</span>
               <span className="font-serif font-black text-secondary text-7xl sm:text-8xl leading-none tracking-tighter">
-                500
+                250
               </span>
             </div>
 
@@ -52,9 +57,16 @@ export default function Summary() {
               ou 12x de <strong className="font-bold text-secondary/80">R$ XX,XX</strong>
             </p>
 
+            <p className="font-serif font-light text-secondary/60 text-sm lg:text-base leading-relaxed max-w-2xl mx-auto mb-8">
+              <strong className="font-bold text-secondary">Atenção:</strong> Essa oferta de 6
+              meses não é vendida publicamente. Você não vai encontrá-la no nosso site ou no
+              Instagram. Ela é exclusiva para você que já deu o primeiro passo no CGS e está
+              nesta página agora.
+            </p>
+
             <Button size="lg" className="w-full sm:w-auto group" asChild>
               <a href="https://pay.hub.la/Bx8I7wO9zk0DmaF1OUEP" target="_blank">
-                Quero o upgrade com 150% de cashback
+                QUERO O UPGRADE
                 <ChevronRight className="h-3 w-3 transition-transform group-hover:translate-x-1" />
               </a>
             </Button>
@@ -91,7 +103,7 @@ export default function Summary() {
             href="#"
             className="font-serif font-light text-secondary/35 text-sm underline hover:text-secondary/60 transition-colors"
           >
-            Prefiro perder o cashback
+            Prefiro perder essa oportunidade
           </a>
         </p>
       </div>
