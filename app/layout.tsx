@@ -42,6 +42,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             style={{ display: "none", visibility: "hidden" }}
           />
         </noscript>
+        <Script
+          src="https://data.hub.la/hub.min.js?wk=wk_npYv7kObhAM3c4lo8pGLuEE89SE2"
+          strategy="afterInteractive"
+        />
         {children}
       </body>
     </html>
