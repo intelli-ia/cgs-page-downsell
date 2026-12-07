@@ -1,64 +1,38 @@
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 import { ImageResponse } from "next/og";
 
-export const size = { width: 32, height: 32 };
+export const size = { width: 64, height: 64 };
 export const contentType = "image/png";
 
+/** Favicon: "CORC" em ouro, caixa alta, Merriweather Black (a fonte do h1). */
 export default async function Icon() {
-  const css = await fetch(
-    "https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@1,900",
-    {
-      headers: {
-        "User-Agent":
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36",
-      },
-    }
-  ).then((r) => r.text());
-
-  const fontUrl = css.match(/url\((.+?)\)/)?.[1] ?? "";
-  const fontData = await fetch(fontUrl).then((r) => r.arrayBuffer());
+  const font = await readFile(
+    join(process.cwd(), "assets", "Merriweather-Black.ttf"),
+  );
 
   return new ImageResponse(
     (
       <div
         style={{
-          background: "white",
           width: "100%",
           height: "100%",
-          borderRadius: "50%",
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          position: "relative",
+          color: "#e59f14",
+          fontFamily: "Merriweather",
+          fontWeight: 900,
+          fontSize: 25,
+          letterSpacing: -1,
         }}
       >
-        <span
-          style={{
-            fontFamily: "Merriweather",
-            fontWeight: 900,
-            fontStyle: "italic",
-            fontSize: 24,
-            color: "#e59f14",
-            lineHeight: 1,
-            position: "absolute",
-            top: "50%",
-            left: "50%",
-            transform: "translate(-50%, -50%)",
-          }}
-        >
-          C
-        </span>
+        CORC
       </div>
     ),
     {
       ...size,
-      fonts: [
-        {
-          name: "Merriweather",
-          data: fontData,
-          style: "italic",
-          weight: 900,
-        },
-      ],
-    }
+      fonts: [{ name: "Merriweather", data: font, weight: 900, style: "normal" }],
+    },
   );
 }
